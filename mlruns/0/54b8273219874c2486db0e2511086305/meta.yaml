@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/54b8273219874c2486db0e2511086305/artifacts
+end_time: 1754122294336
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 54b8273219874c2486db0e2511086305
+run_name: bittersweet-crow-70
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754122294306
+status: 3
+tags: []
+user_id: Utkarsh

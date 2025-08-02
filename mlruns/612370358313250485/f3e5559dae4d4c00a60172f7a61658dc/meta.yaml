@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/612370358313250485/f3e5559dae4d4c00a60172f7a61658dc/artifacts
+end_time: 1754124339808
+entry_point_name: ''
+experiment_id: '612370358313250485'
+lifecycle_stage: active
+run_id: f3e5559dae4d4c00a60172f7a61658dc
+run_name: big-skink-535
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754124339582
+status: 3
+tags: []
+user_id: Utkarsh

@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/612370358313250485/ade3ae4a1fdc4d69a516f7c5fe1b15a5/artifacts
+end_time: 1754124173450
+entry_point_name: ''
+experiment_id: '612370358313250485'
+lifecycle_stage: active
+run_id: ade3ae4a1fdc4d69a516f7c5fe1b15a5
+run_name: overjoyed-vole-698
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754124173223
+status: 3
+tags: []
+user_id: Utkarsh

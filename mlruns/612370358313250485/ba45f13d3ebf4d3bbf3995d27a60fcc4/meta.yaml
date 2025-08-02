@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/612370358313250485/ba45f13d3ebf4d3bbf3995d27a60fcc4/artifacts
+end_time: 1754124909420
+entry_point_name: ''
+experiment_id: '612370358313250485'
+lifecycle_stage: active
+run_id: ba45f13d3ebf4d3bbf3995d27a60fcc4
+run_name: legendary-dove-909
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754124905746
+status: 3
+tags: []
+user_id: Utkarsh

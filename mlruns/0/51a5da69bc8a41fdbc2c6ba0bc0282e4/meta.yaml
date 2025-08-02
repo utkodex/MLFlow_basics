@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/51a5da69bc8a41fdbc2c6ba0bc0282e4/artifacts
+end_time: 1754123946499
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 51a5da69bc8a41fdbc2c6ba0bc0282e4
+run_name: smiling-loon-381
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754123946255
+status: 3
+tags: []
+user_id: Utkarsh
